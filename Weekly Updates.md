@@ -16,9 +16,9 @@ _to be added for the current week by Wednesday Evening_
 ### Jingjing
 **ToDo:**
 
-_added by Kim: as of yet, not final_
-1. Get up to speed with Javascript, HTML, and the project.
-2. **Possibly** start looking into mousedrag pan. 
+1. Get up to speed with Javascript, HTML by going through tutorials
+2. Read through the paper, specs and code of the project.
+3. **Possibly** start looking into mousedrag pan. 
 
 **Weekly Report:**
 
