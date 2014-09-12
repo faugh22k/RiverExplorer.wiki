@@ -27,4 +27,4 @@ _to be added for the current week by Wednesday Evening_
 
 
 ### Previous weeks should go here as new weeks are added to the top.
-_Formatting not final._
+_Formatting and deadlines not final._
