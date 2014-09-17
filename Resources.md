@@ -9,6 +9,10 @@ DOM: Document Object Model
 * http://www.quirksmode.org/dom/intro.html  
 * http://www.w3schools.com/js/js_htmldom.asp       
  
+JSON (data serialization)
+* http://www.w3schools.com/json/
+* http://json.org/
+
 A Couple Quirks You Could Run Into 
 * http://designpepper.com/blog/drips/the-problem-with-testing-for-nan-in-javascript.html     
 * http://raganwald.com/2014/01/14/the-new-javascript-problem.html  
