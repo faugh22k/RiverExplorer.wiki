@@ -6,7 +6,7 @@
 1. Help Jingjing with any resource-finding she needs/questions she has!
 2. Get everything set up on GitHub, including a formalization or listing of anything ambiguous.
 3. Look through the raw data files to find out what is possible to achieve from the current subnetwork; continue analyzing the data after that.
-4. Prepare a test case to send to Xiaojian (orivided that this makes sense after 2)
+4. Prepare a test case to send to Xiaojian (provivided that this makes sense after 2)
 
 
 **Weekly Report:**
