@@ -22,7 +22,11 @@ _to be added for the current week by Wednesday Evening_
 
 **Weekly Report:**
 
-_to be added for the current week by Wednesday Evening_
+1. Completed codeSchool JavaScript courses, played around with html and js hosted on local machine.
+2. Read the paper, specs and code for the project.  
+3. Cloned directory locally and got the website on local machine.
+4. Have not started looking into mousedrag pan yet. It goes to next week's ToDo list.
+
 
 
 
