@@ -30,6 +30,22 @@
 3. Cloned directory locally and got the website on local machine.
 4. Have not started looking into mousedrag pan yet. It goes to next week's ToDo list.
 
+# September 18th:  
+
+### Kim
+**ToDo:**
+
+**Weekly Report:**
+ 
+
+### Jingjing
+**ToDo:**
+
+1. Pan by mouse drag
+   - add something behind river to listen
+   - add listener to canvas/svg object directly
+
+**Weekly Report:**
 
 
 
