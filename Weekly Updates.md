@@ -11,7 +11,10 @@
 
 **Weekly Report:**
 
-_to be added for the current week by Wednesday Evening_
+1. Set-up GitHub. (code, wiki, issues)
+2. Compiled resources for beginning web development. 
+3. Debugged solution display!!! Found a bug in the the code that traces through the solution, and now the displayed solution has more of an effect on the network. 
+4. While I traced through data and solutions, this needs to be done again now that I've found the bug in order to verify correctness.  
 
 ### Jingjing
 **ToDo:**
