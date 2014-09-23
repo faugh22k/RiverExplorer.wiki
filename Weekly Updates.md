@@ -46,11 +46,11 @@
    - add listener to canvas/svg object directly
 
 **Weekly Report:**
-* 1. Tried adding transparent picture. It definitely doesn't work, because they block each other (picture and canvas)
-* 2. Added listener directly to canvas to listen to mouse events
-* 3. Used mousedown, mousemove, and mouseup in combo to make the drag, works fine.
-* 4. There is still a tiny bug when user drag out of canvas range and mouse up, it stays in dragging mode instead of stops, because canvas is unaware of the up event.
-* 5. implement zoom through mouse scroll for fun...(but this blocked the page scroll up and down so we only use drag the side bar to scroll down now)
+* Tried adding transparent picture. It definitely doesn't work, because they block each other (picture and canvas)
+* Added listener directly to canvas to listen to mouse events
+* Used mousedown, mousemove, and mouseup in combo to make the drag, works fine.
+* There is still a tiny bug when user drag out of canvas range and mouse up, it stays in dragging mode instead of stops, because canvas is unaware of the up event.
+* Implement zoom through mouse scroll for fun...(but this blocked the page scroll up and down so we only use drag the side bar to scroll down now)
 
 
 
