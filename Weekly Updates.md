@@ -1,3 +1,32 @@
+# September 18th:  
+
+### Kim
+**ToDo:**
+
+1. Examine inconsistency of passabilities.
+   - Examine unusually high number of barriers (especially dams) in the subnetwork.
+   - Extract another subnetwork for comparison. 
+
+2. Write script to take the ID of a subnetwork node and get the original node ID.
+3. Trace through the solution found by the program to verify correctness. 
+
+**Weekly Report:**
+ 
+
+### Jingjing
+**ToDo:**
+
+1. Pan by mouse drag
+   - add something behind river to listen
+   - add listener to canvas/svg object directly
+
+**Weekly Report:**
+* Tried adding transparent picture. It definitely doesn't work, because they block each other (picture and canvas)
+* Added listener directly to canvas to listen to mouse events
+* Used mousedown, mousemove, and mouseup in combo to make the drag, works fine.
+* There is still a tiny bug when user drag out of canvas range and mouse up, it stays in dragging mode instead of stops, because canvas is unaware of the up event.
+* Implement zoom through mouse scroll for fun...(but this blocked the page scroll up and down so we only use drag the side bar to scroll down now)
+
 # September 14th:  
 
 ### Kim
@@ -30,27 +59,7 @@
 3. Cloned directory locally and got the website on local machine.
 4. Have not started looking into mousedrag pan yet. It goes to next week's ToDo list.
 
-# September 18th:  
 
-### Kim
-**ToDo:**
-
-**Weekly Report:**
- 
-
-### Jingjing
-**ToDo:**
-
-1. Pan by mouse drag
-   - add something behind river to listen
-   - add listener to canvas/svg object directly
-
-**Weekly Report:**
-* Tried adding transparent picture. It definitely doesn't work, because they block each other (picture and canvas)
-* Added listener directly to canvas to listen to mouse events
-* Used mousedown, mousemove, and mouseup in combo to make the drag, works fine.
-* There is still a tiny bug when user drag out of canvas range and mouse up, it stays in dragging mode instead of stops, because canvas is unaware of the up event.
-* Implement zoom through mouse scroll for fun...(but this blocked the page scroll up and down so we only use drag the side bar to scroll down now)
 
 
 
