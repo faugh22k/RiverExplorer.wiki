@@ -11,7 +11,29 @@
 3. Trace through the solution found by the program to verify correctness. 
 
 **Weekly Report:**
- 
+
+1. Now have the same river network with very different passabilities! After a lot of combing through all of my python code I found an inconsistency with where the barrier information was coming from.  
+   - As a result, some of the coloring may be off: for the first time we have some (a lot) of nodes that aren't barriers.
+   - While I did not have time to comb through the found solution (the python code took a long time) I believe that the shown solution now makes much more sense: the nodes in this network that are barriers are further downstream in the network, which explains why no actions were taken at/near the root of the selected subnetwork. 
+
+2. Reduced the number of coordinates used for the stream segments. 
+   - While the json file is not much smaller, once the file is loaded the page finishes its display much more quickly. 
+   - (I did this before the other to-do list items because I thought the expected speed improvement would be very helpful)
+
+3. Tested zoom and pan (on mac laptop):
+   - Chrome:  
+       - mousedrag to pan 
+       - pinch or stretch fingers to zoom in/out
+   - Safari:  
+       - mousedrag to pan 
+       - scroll to zoom in or out (sometimes responded to scroll and sometimes did not)
+   - Firefox: 
+       - mousedrag to pan 
+       - cannot zoom with pinch or with scroll.
+       - no longer responds to + and - keys for zoom. 
+       - no longer responds to hover
+
+4. Translation of node ID to original ID is unnecessary: the IDs of nodes and barriers are unchanged.
 
 ### Jingjing
 **ToDo:**
