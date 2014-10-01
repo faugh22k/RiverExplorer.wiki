@@ -6,10 +6,10 @@
 
 ### Jingjing
 **ToDo:**
-1, Github shell commands
-2, bugFix: Mouse up event on another object
-3, Pan zoom scaling
-4, Firefox issue: ○ Zoom buttons
+1. Github shell commands
+2. bugFix: Mouse up event on another object
+3. bugFix: Pan zoom scaling
+4. Firefox issue: ○ Zoom buttons
 
 
 **Report**
