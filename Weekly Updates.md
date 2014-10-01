@@ -20,8 +20,8 @@
 * further reduce file size 
 * Json format? Compressed json tool
 * Display hover data:
-	*  Budget
-        *  reward
+  * Budget
+  * reward
 
 
 
