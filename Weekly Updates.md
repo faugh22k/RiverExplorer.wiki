@@ -14,7 +14,7 @@
 
 **Report**
 
-### Other possible ToDo:
+### Other possible things ToDo:
 * run on another network
 * run on bigger network
 * further reduce file size 
