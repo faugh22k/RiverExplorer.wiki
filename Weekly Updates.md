@@ -1,3 +1,30 @@
+# September 25th to October 1st
+
+### Kim
+**ToDo:**
+**Report**
+
+### Jingjing
+**ToDo:**
+1, Github shell commands
+2, bugFix: Mouse up event on another object
+3, Pan zoom scaling
+4, Firefox issue: ○ Zoom buttons
+
+
+**Report**
+
+### Other possible ToDo:
+* run on another network
+* run on bigger network
+* further reduce file size 
+* Json format? Compressed json tool
+* Display hover data:
+	*  Budget
+        *  reward
+
+
+
 # September 18th:  
 
 ### Kim
