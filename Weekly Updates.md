@@ -19,6 +19,14 @@
         - http://java.dzone.com/articles/just-drop-binary-if-youre
         - http://www.serverwatch.com/tutorials/article.php/3514866/Using-HTTP-Compression.htm
 
+2. Added an area on the website to display overall information about the network! Currently, it displays the current budget, the current habitat, the original habitat, and the habitat gain. 
+3. Bigger Network...
+   - The good news: the network for which opt was generated does not take ages to load!
+   - The bad news: the display does not appear to be correct. Either there are multiple disjoint networks within opt, or many stream segments are not colored properly. Selection and deselection also does not quite behave. I'm working on debugging this currently. 
+        - I have added code to deselect any networks other than the one with the currently selected node. (It's only a couple of lines--it should have been added when we realized that the tool might have more than one network in it at a time)
+        - I am writing a python script to load in a network and then give information about nodes when given a node id, and to print out information from multiple input sources. It seemed as though this could be helpful. 
+        - I intend to color all stream segments a different color when they are created, to see if we are truly never getting to them when setting all the colors for the network (initially, and on node selection and budget change).
+
 ### Jingjing
 **ToDo:**
 * Github shell commands
