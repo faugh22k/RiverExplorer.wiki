@@ -20,7 +20,10 @@
 
 
 **Report** 
-
+* bugFix: Mouse up event on another object
+   * after fixing this I realized i better not fix it, because if we drag it out of range and let go then we lose it foreverr...So it is better for it to fail to listen to mouse up event and continue to follow the mouse.
+* bugFix: Pan zoom scaling
+* Firefox issue: ○ Zoom buttons
 
 
 
