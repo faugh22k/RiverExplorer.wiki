@@ -8,7 +8,8 @@
    - Compressed json might work if it is supported. 
 3. Add an area to the website do display budget information and to display habitat reward. 
 
-**Report**
+**Report** 
+  
 1. Smaller data file: Some online sources suggest data serialization formats similar to JSON, while others recommend using HTTP encoding, and others seem to work to reduce the size of JSON objects. There are a lot of different opinions online, so it is possibly a little hard to say what would be best without more experience/context. It also seems as though more focus is on data being sent _from_ clients, rather than from the server, as the server might have more ability to compress files first. There is also the concern of how to _decompress_ files. 
    - JSONC: https://github.com/tcorral/JSONC   
    - Other JSON-like resources: 
