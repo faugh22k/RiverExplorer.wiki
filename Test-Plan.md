@@ -7,4 +7,5 @@
 2. Pan (through mouse, key, and text field)
 3. Hover over a node 
 4. Select a node 
+4. Change the budget
 
