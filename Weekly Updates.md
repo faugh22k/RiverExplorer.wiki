@@ -2,6 +2,12 @@
 
 ### Kim
 **ToDo:**
+
+1. Test website on another network (and a bigger one).
+2. Look into ways to further reduce file size. 
+   - Compressed json might work if it is supported. 
+3. Add an area to the website do display budget information and to display habitat reward. 
+
 **Report**
 
 ### Jingjing
@@ -12,16 +18,8 @@
 * Firefox issue: ○ Zoom buttons
 
 
-**Report**
+**Report** 
 
-### Other possible things ToDo:
-* run on another network
-* run on bigger network
-* further reduce file size 
-* Json format? Compressed json tool
-* Display hover data:
-  * Budget
-  * reward
 
 
 
