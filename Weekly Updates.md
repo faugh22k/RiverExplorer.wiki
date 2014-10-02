@@ -1,3 +1,5 @@
+# October 2nd to October 8th
+
 # September 25th to October 1st
 
 ### Kim
