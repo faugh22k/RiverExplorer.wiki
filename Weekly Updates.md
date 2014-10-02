@@ -25,6 +25,7 @@
 * bugFix: Mouse up event on another object
 * bugFix: Pan zoom scaling
 * Firefox issue: ○ Zoom buttons
+               * Spent way too much time playing with CSS..... (It is fun!)
 
 
 **Report** 
