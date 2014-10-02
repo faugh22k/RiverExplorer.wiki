@@ -25,7 +25,7 @@
 * bugFix: Mouse up event on another object
 * bugFix: Pan zoom scaling
 * Firefox issue: ○ Zoom buttons
-               * Spent way too much time playing with CSS..... (It is fun!)
+               
 
 
 **Report** 
@@ -37,6 +37,7 @@
         * When the scale is 1, when shifting viewbox by the amount mouse coordinates changed, seems the viewbox is moving faster than the mouse. I haven't figured out whether viewbox and mouse coordinates are using the same measurement or how they are related. 
 
 * Firefox issue: ○ Zoom buttons
+                 *  Spent way too much time playing with CSS..... (It is fun!)
 
 
 
