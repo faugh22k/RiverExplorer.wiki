@@ -26,6 +26,7 @@
         - I have added code to deselect any networks other than the one with the currently selected node. (It's only a couple of lines--it should have been added when we realized that the tool might have more than one network in it at a time)
         - I am writing a python script to load in a network and then give information about nodes when given a node id, and to print out information from multiple input sources. It seemed as though this could be helpful. 
         - I intend to color all stream segments a different color when they are created, to see if we are truly never getting to them when setting all the colors for the network (initially, and on node selection and budget change).
+   - **Update: apparently there are 3967 roots. Since this is supposedly the network for with opt was generated (and it is the one from the visualizations we have) this seems incorrect. Ultimately, there may be a data problem, though the website should handle the extreme number of networks better than it does.**
 
 ### Jingjing
 **ToDo:**
