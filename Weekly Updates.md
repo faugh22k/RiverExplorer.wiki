@@ -1,5 +1,24 @@
 # October 2nd to October 8th
 
+## Kim 
+**ToDo**
+
+1. Prepare for presentation.
+2. Work out kinks in website. 
+   - Specific focus on debugging the larger network
+3. Remove the text field inputs and possibly shift to locations of the information areas for nodes and the solution.
+
+**Report**
+
+## Jingjing
+**ToDo**
+* Prepare for presentation. 
+* Begin working on/thinking about the radar visualization website. 
+* (jotted down by Kim)
+
+**Report**
+
+
 # September 25th to October 1st
 
 ### Kim
