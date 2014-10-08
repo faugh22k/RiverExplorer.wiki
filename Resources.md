@@ -79,3 +79,11 @@ http://www.sublimetext.com/
 
 ## Git Commands
 http://www.siteground.com/tutorials/git/commands.htm
+### How to solve conflicts in git
+    *Git log
+	- Get the history
+    *Git cherry-pick <id>
+	- To recommit change
+    *When there is conflict
+	- Open file to edit conflict 
+    *Git commit
