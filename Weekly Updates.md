@@ -14,11 +14,15 @@
 **ToDo**
 * Prepare for presentation. 
 * Begin working on/thinking about the radar visualization website. 
-* (jotted down by Kim)
+
 
 **Report**
-
-
+*Libraries & data used for bird-visualization:
+     *[D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a [topojson] file. (So we need our data to be some topojson file.)
+     * CartoDB Platform: library used to retrieve data / interact with data
+     * bird migration altitude data : https://lifewatch-inbo.cartodb.com/tables/bird_migration_altitude_profiles/public
+     * they used code from a Tokyo wind&pollutants visualization project on github:
+        https://github.com/cambecc/air
 # September 25th to October 1st
 
 ### Kim
