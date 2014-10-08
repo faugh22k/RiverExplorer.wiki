@@ -18,7 +18,7 @@
 
 **Report**
 * Libraries & data used for bird-visualization:
-     * [D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a [topojson] file. (So we need our data to be some topojson file.)
+     * [D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a [topojson](data/basemap/basemap.topojson) file. (So we need our data to be some topojson file.)
      *  CartoDB Platform: library used to retrieve data / interact with data
         * API : http://docs.cartodb.com/cartodb-platform/cartodb-js.html#create-a-visualization-from-scratch
         * Looked through some tutorial: some initial starting sample https://github.com/CartoDB/cartodb.js/blob/develop/examples/easy.html
