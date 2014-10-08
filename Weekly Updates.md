@@ -19,6 +19,7 @@
 **Report**
 * Libraries & data used for bird-visualization:
      * [D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a **topojson** file. (So we need our data to be some topojson file.)
+        * Found a really pretty visualization drawn with this D3.js: http://d3.artzub.com/wbca/
      *  **CartoDB** Platform: library used to retrieve data / interact with data
         * [Bird migration altitude profiles](https://lifewatch-inbo.cartodb.com/tables/bird_migration_altitude_profiles/public) and [radar locations](https://lifewatch-inbo.cartodb.com/tables/radars/public) data are hosted on CartoDB. Looks like they are **GeoJson** files, do we have those?
         * API : http://docs.cartodb.com/cartodb-platform/cartodb-js.html#create-a-visualization-from-scratch
