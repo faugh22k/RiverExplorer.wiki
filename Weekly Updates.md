@@ -17,6 +17,7 @@
 
 
 **Report**
+* Added git commands sequence for solving conflicts that Dan discovered last week to the resource section, under GIT.
 * Libraries & data used for bird-visualization:
      * [D3.js](http://d3js.org/). There are geospatial functions for drawing a svg basemap from a **topojson** file. (So we need our data to eventually be some topojson file.)
         * D3 on github: https://github.com/mbostock/d3
