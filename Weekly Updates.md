@@ -25,7 +25,7 @@
         * Map tutorial: http://bost.ocks.org/mike/map/ this talks about how to get map data + converting geoJSon and topoJSon.
         * Found a really pretty visualization drawn with this D3.js: http://d3.artzub.com/wbca/
         * Even found a Chinese API https://github.com/mbostock/d3/wiki/Api%E5%8F%82%E8%80%83, just noting down for fun....
-     *  **CartoDB** Platform: library used to retrieve data / interact with data
+     *  **[CartoDB](http://docs.cartodb.com/)** Platform: library used to retrieve data / interact with data
         * [Bird migration altitude profiles](https://lifewatch-inbo.cartodb.com/tables/bird_migration_altitude_profiles/public) and [radar locations](https://lifewatch-inbo.cartodb.com/tables/radars/public) data are hosted on CartoDB. Looks like they are **GeoJson** files, do we have those?
         * API : http://docs.cartodb.com/cartodb-platform/cartodb-js.html#create-a-visualization-from-scratch
         * Looked through some tutorial: some initial starting sample https://github.com/CartoDB/cartodb.js/blob/develop/examples/easy.html
