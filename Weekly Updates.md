@@ -21,6 +21,9 @@
      * [D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a [topojson] file. (So we need our data to be some topojson file.)
      *  CartoDB Platform: library used to retrieve data / interact with data
         * Looked through some tutorial: some initial starting sample https://github.com/CartoDB/cartodb.js/blob/develop/examples/easy.html
+        * This library can integrate google map visualization, might be useful to our river graph too:
+               * Visualization Example: http://cartodb.github.io/cartodb.js/examples/gmaps.html
+               * Google map integration source code: https://github.com/CartoDB/cartodb.js/blob/develop/examples/gmaps.html
      *  bird migration altitude data : https://lifewatch-inbo.cartodb.com/tables/bird_migration_altitude_profiles/public
      *  they used code from a Tokyo wind&pollutants visualization project on github:
         https://github.com/cambecc/air
