@@ -18,7 +18,7 @@
 
 **Report**
 * Libraries & data used for bird-visualization:
-     * [D3.js](http://d3js.org/). There is are geospatial functions for drawing a svg basemap from a **topojson** file. (So we need our data to be some topojson file.)
+     * [D3.js](http://d3js.org/). There are geospatial functions for drawing a svg basemap from a **topojson** file. (So we need our data to be some topojson file.)
         * D3 on github: https://github.com/mbostock/d3
         * D3 tutorials: https://github.com/mbostock/d3/wiki/Tutorials
         * Found a really pretty visualization drawn with this D3.js: http://d3.artzub.com/wbca/
