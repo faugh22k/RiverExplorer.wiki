@@ -1,12 +1,12 @@
 1. Make the following changes in httpd.conf:
 
-# To enable compression for json files only
+\# To enable compression for json files only
 <Directory "/Library/WebServer/Documents">
     # Add this line
     AddOutputFilterByType DEFLATE application/json
 </Directory>
 
-# To use pre-compressed file
+\# To use pre-compressed file
 <IfModule mime_module>
 
     # Uncommented this line
