@@ -1,6 +1,6 @@
 1. Make the following changes in httpd.conf:
 
-`
+~~~~~~ {.text}
 # To enable compression for json files only
 <Directory "/Library/WebServer/Documents">
     # Add this line
@@ -17,4 +17,4 @@
     #AddType application/x-gzip .gz .tgz
 
 </IfModule>
-`
+~~~~~~
