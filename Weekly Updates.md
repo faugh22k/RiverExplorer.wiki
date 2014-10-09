@@ -10,6 +10,14 @@
 
 **Report**
 
+1. Prepared slides for presentation, practiced presentation, and so on. This took awhile (probably more than necessary) because I'm really particular about how things look. 
+2. Got the website layout to work better!
+   - The two information displays (overall solution, and node hover) are now in the bottom corners of the website.
+   - The budget slider no longer jumps up and down as node information comes and goes. 
+   - The budget slider is not below the information areas. 
+   - The length of the website no longer changes, so scrolling is not required, and the node information and budget slip off the bottom! 
+3. Changed color of information text to provide more contrast--picked a color from the possible stream segment accessibility colors. 
+
 ## Jingjing
 **ToDo**
 * Prepare for presentation. 
