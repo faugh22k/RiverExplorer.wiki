@@ -1,6 +1,6 @@
 1. Make the following changes in httpd.conf:
 
-~~~~~~ {.text}
+    ~~~~~~ {.text}
 # To enable compression for json files only
 <Directory "/Library/WebServer/Documents">
     # Add this line
@@ -17,13 +17,13 @@
     #AddType application/x-gzip .gz .tgz
 
 </IfModule>
-~~~~~~
+    ~~~~~~
 2. Test and restart apache
-~~~~~~ {.text}
+    ~~~~~~ {.text}
 sudo apachectl -t (test configuration)
 sudo apachectl restart 
-~~~~~~
+    ~~~~~~
 3. Create compressed copy of json file
-~~~~~~ {.text}
+    ~~~~~~ {.text}
 gzip -c BarrierAndStreamInfoOptNetworkReduced2.json > BarrierAndStreamInfoOptNetworkReduced2.json.gz
-~~~~~~
+    ~~~~~~
