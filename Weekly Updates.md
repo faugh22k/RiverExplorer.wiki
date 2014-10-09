@@ -1,5 +1,4 @@
 # October 9th to October 15th
-
 ## Kim
 **ToDo**
 
@@ -7,6 +6,8 @@
 
 ## Jingjing
 **ToDo**
+* cool website: http://earth.nullschool.net/jp/#current/wind/surface/level/orthographic=284.23,-84.84,285
+* make a map
 
 **Report**
 
