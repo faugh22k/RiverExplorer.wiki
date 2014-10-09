@@ -18,12 +18,16 @@
 
 </IfModule>
     ~~~~~~
+
 2. Test and restart apache
+
     ~~~~~~ {.text}
 sudo apachectl -t (test configuration)
 sudo apachectl restart 
     ~~~~~~
+
 3. Create compressed copy of json file
+
     ~~~~~~ {.text}
 gzip -c BarrierAndStreamInfoOptNetworkReduced2.json > BarrierAndStreamInfoOptNetworkReduced2.json.gz
     ~~~~~~
