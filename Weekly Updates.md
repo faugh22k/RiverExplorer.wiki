@@ -1,7 +1,8 @@
 # October 9th to October 15th
 ## Kim
 **ToDo**
-1. Debug larger network.
+
+1. Debug larger network.  
 2. Update visual display of barriers to distinguish between dams and crossings. 
 
 **Report**
