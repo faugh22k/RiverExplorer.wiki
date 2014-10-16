@@ -7,6 +7,21 @@
 
 **Report**
 
+I debugged the behavior of website when multiple distinct networks are present (primarily selection and deselection). I haven't finished debugging, but I have managed to determine some new information! 
+
+Information found: 
+   - In optNetwork data that the website receives, there are over 3000 roots. This seems to be a data problem. 
+   - In the display of the networks for optData, there are many segments that are never colored. They are created,
+but for some reason they are not reachable through the nodes and therefore are never changed (those are now shown in red). 
+      - I found that there is a tiny segment in the subnetwork we've been using that has the same situation because there are two streams with the same downstream and upstream nodes, but with otherwise different data. This causes the first segment created to be overwritten, and the second one is the one linking the two nodes. 
+      - This does not seem to explain all of the uncolored segments in optNetwork. 
+         - Some segments seem to link two nodes that are not actually connected according to the website.
+         - Sometimes segments are red at the end (the most upstream) of the path through the network, and do not
+have a visible upstream node. 
+         - Some segments might be uncolored because the nodes they're connected to are unreachable, though this would be unexpected in light of the fact that all nodes are correctly colored gray when unselected at the initial loaded network. Unfortunately, some nodes do not recolor when clicked. 
+
+Ultimately, while I am not finished looking for more information about circumstances where stream segments are not reachable/colored, I have shifted to trying to examine the data. This is a challenging error to be investigating in that there has been no hint of these issues in the other network(s) we've seen. This implies that the problem does not directly lie with my JSON conversion script. It also tells us that at least sometimes, my network extraction scripts work as well. I'm looking at both my scripts and the (original) data itself in trying to find the problem. 
+
 ## Jingjing
 **ToDo**
 * cool website: http://earth.nullschool.net/jp/#current/wind/surface/level/orthographic=284.23,-84.84,285
