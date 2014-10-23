@@ -18,7 +18,7 @@
    - When stream segments are joining the upstream and downstream nodes, they do not end up managing to do so because some are absent by this point. At least, it currently seems that way. 
 
 # Jingjing
-**ToDO**
+**ToDo** 
 * Use the same procedure to produce json files for US map shape file
 * Draw the US map
 
