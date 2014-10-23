@@ -1,3 +1,19 @@
+# October 16th to October 22th
+## Kim
+**ToDO**
+**Report**
+
+# Jingjing
+**ToDO**
+* Use the same procedure to produce json files for US map shape file
+* Draw the US map
+**Report**
+* downloaded the shape data from http://www.naturalearthdata.com/downloads/50m-cultural-vectors/
+* used countries shape file and populated places shape file to create two geojson files
+* created topojson file from the two geojson files
+* created a webpage to display the map
+* files are committed to : https://github.com/rjjkathy/BirdMigrationVisualization
+
 # October 9th to October 15th
 ## Kim
 **ToDo**
@@ -28,6 +44,10 @@ Ultimately, while I am not finished looking for more information about circumsta
 * make a map
 
 **Report**
+* There is an open issue with the necessary software installation (Node.js, then topojson installation) on Windows. Tried most of the possible solutions found online it still didn't work on Windows. The error messages says it is likely to be an error with the code and sent notification to author.
+* I did not have my Mac with me during break so wasn't able to create the initial json files needed
+* Installation worked on my mac when I got back 
+* Followed the map tutorial and reproduced the Britain map
 
 # October 2nd to October 8th
 
