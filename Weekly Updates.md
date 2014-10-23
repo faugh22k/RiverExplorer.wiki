@@ -9,9 +9,10 @@
  
 1. Good news: found out what is happening with nodes/streams to make it so that the larger network is fragmented and disconnected from itself. 
    - Nodes present in the original data are not present in the website. 
+      - This problem does not show any signs of ocurring in the subnetwork we have been working with. 
    - The children of the absent nodes are designated as roots in the site (because their parents are not there) 
    - The absent nodes are present in the original data, the slightly processed data, and the formatted json.
-   - Therefore, the problem originates in the javascript code. 
+   - Therefore, the problem originates in the javascript code.  
 2. The not awesome news: thus far, have not found the bug in NetworkExplorer. 
    - Most of my time was spent combing through the data to determine which code started the problem. 
    - I have determined that though the absent nodes are present in the json data, only one (of the subnetwork I was tracking the data for) was read into the tool.
