@@ -1,3 +1,14 @@
+# October 23rd to October 29th
+## Kim 
+**ToDo**
+
+**Report**
+
+## Jingjing
+**ToDo**
+
+**Report**
+
 # October 16th to October 22th
 ## Kim
 **ToDo**
