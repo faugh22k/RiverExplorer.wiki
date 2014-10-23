@@ -1,11 +1,17 @@
 # October 23rd to October 29th
 ## Kim 
-**ToDo**
+**ToDo**  
+
+1. Hopefully find the problem in the javascript code! (with the disappearing nodes and unreachable stream segments. 
+2. Zoom from center, pan move with mouse (if need a break from the debugging). 
 
 **Report**
 
 ## Jingjing
 **ToDo**
+
+* Display map of Northeastern United States.   
+(added by Kim)
 
 **Report**
 
