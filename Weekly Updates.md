@@ -1,6 +1,6 @@
 # October 16th to October 22th
 ## Kim
-**ToDO**
+**ToDo**
 
 1. Debug larger network! 
 2. Tweak zoom and pan if manage to debug larger network/need to switch gears for break.
