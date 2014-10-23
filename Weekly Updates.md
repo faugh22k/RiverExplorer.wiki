@@ -1,7 +1,21 @@
 # October 16th to October 22th
 ## Kim
 **ToDO**
+
+1. Debug larger network! 
+2. Tweak zoom and pan if manage to debug larger network/need to switch gears for break.
+
 **Report**
+ 
+1. Good news: found out what is happening with nodes/streams to make it so that the larger network is fragmented and disconnected from itself. 
+   - Nodes present in the original data are not present in the website. 
+   - The children of the absent nodes are designated as roots in the site (because their parents are not there) 
+   - The absent nodes are present in the original data, the slightly processed data, and the formatted json.
+   - Therefore, the problem originates in the javascript code. 
+2. The not awesome news: thus far, have not found the bug in NetworkExplorer. 
+   - Most of my time was spent combing through the data to determine which code started the problem. 
+   - I have determined that though the absent nodes are present in the json data, only one (of the subnetwork I was tracking the data for) was read into the tool.
+   - When stream segments are joining the upstream and downstream nodes, they do not end up managing to do so because some are absent by this point. At least, it currently seems that way. 
 
 # Jingjing
 **ToDO**
