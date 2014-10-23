@@ -7,6 +7,7 @@
 **ToDO**
 * Use the same procedure to produce json files for US map shape file
 * Draw the US map
+
 **Report**
 * downloaded the shape data from http://www.naturalearthdata.com/downloads/50m-cultural-vectors/
 * used countries shape file and populated places shape file to create two geojson files
