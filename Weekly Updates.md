@@ -29,6 +29,8 @@ The patch takes us from over 3000 nodes to 40 nodes. Thankfully, the network in 
 * Added states color changes
 * Changed background color scheme
 * Added major cities display
+* New files committed to : https://github.com/rjjkathy/BirdMigrationVisualization
+
 
 # October 16th to October 22th
 ## Kim
