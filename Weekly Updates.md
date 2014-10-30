@@ -18,10 +18,17 @@ The patch takes us from over 3000 nodes to 40 nodes. Thankfully, the network in 
 ## Jingjing
 **ToDo**
 
-* Display map of Northeastern United States.   
-(added by Kim)
+* Display map of Northeastern United States.
+* Display more details on the map(states borders etc).
+* Color scheme to make it look cooler.   
+
 
 **Report**
+* Integrated another geojson file with states information into the existing topojson file
+* Added states border display
+* Added states color changes
+* Changed background color scheme
+* Added major cities display
 
 # October 16th to October 22th
 ## Kim
