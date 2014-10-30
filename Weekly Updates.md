@@ -6,6 +6,13 @@
 2. Zoom from center, pan move with mouse (if need a break from the debugging). 
 
 **Report**
+Have a patch for the problem, but have not solved the root of the issue. In the part where connections are formed between nodes using the streams data, there are many nodes not present. The patch is creating nodes for the missing ones, with default non-barrier status. I am still investigating the absence of the nodes. 
+
+I intend to have the patch report the IDs of the nodes that are missing. Using that, I'll double check that those node IDs are not encountered when reading in the nodes. (Since they are not in our Dictionary, they really shouldn't be read in, but it seems safest to double check that)
+
+If the nodes indeed are not read in, I'm going to give all missing IDs to a python program that will record which ones, if any, were in the data sent over. 
+
+The patch takes us from over 3000 nodes to 40 nodes. Thankfully, the network in the tool seems to behave with the patch! It is slow to repaint, so I intend to add a variable that tracks whether a repaint is required for each portion of the network. Since iterating very the network without painting does not take much time, this should speed things up immensely when selecting different portions of the network. It will, however, not improve matters when the entire network is selected and the accessibilities have changed. 
 
 ## Jingjing
 **ToDo**
