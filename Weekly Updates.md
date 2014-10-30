@@ -18,18 +18,22 @@ The patch takes us from over 3000 nodes to 40 nodes. Thankfully, the network in 
 ## Jingjing
 **ToDo**
 
+* Look into how some of the things in d3 work.
 * Display map of Northeastern United States.
 * Display more details on the map(states borders etc).
 * Color scheme to make it look cooler.   
 
 
 **Report**
+* Studied the tutorials about what the d3 codes are doing/ how they work, and added information to project wiki:
+           * https://github.com/rjjkathy/BirdMigrationVisualization/wiki/How-things-work          
 * Integrated another geojson file with states information into the existing topojson file
 * Added states border display
 * Added states color changes
 * Changed background color scheme
 * Added major cities display
-* New files committed to : https://github.com/rjjkathy/BirdMigrationVisualization
+* New files committed to : 
+          * https://github.com/rjjkathy/BirdMigrationVisualization
 
 
 # October 16th to October 22th
