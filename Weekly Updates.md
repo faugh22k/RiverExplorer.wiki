@@ -16,10 +16,18 @@ I added the painting optimization. The big network is slow, but it isn't as slow
 ## Jingjing
 **ToDo**
 
-* Add arrow to the map for the bird velocity. 
-(draft by Kim)
+* Try to extract data from the topoJSON containing bird information
+* Experiment with animation
 
 **Report**
+* made a mini animation with made up vectors
+* made arrow with made up coordinates 
+* encountered many problems trying to get the real data out of topoJSON
+     * took a look at the raw topoJSON file, the geoJSON data with the fields might be lost?
+     * it might be encoded like we talked about last time
+     * found the Europe bird project, that involved some sql stuff when dealing with the bird data, that might be what I am lacking -> need help understanding what they did to the bird data 
+
+
 
 
 # October 23rd to October 29th
