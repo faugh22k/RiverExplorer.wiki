@@ -27,7 +27,8 @@ I added the painting optimization. The big network is slow, but it isn't as slow
      * took a look at the raw topoJSON file, the geoJSON data with the fields might be lost?
      * it might be encoded like we talked about last time
      * in the Europe bird project, thay involved some sql stuff when dealing with the bird data, that might be what I am lacking -> need help understanding what they did to the bird data 
-* changed the code structure by separating the css html and js files, a mysterious blue rectangle appeared above the map although I did not add any html/css for that
+     * I have a feeling that the d3 investigation should be almost done, it is used to display the bottom layer of map & radar location, the next step involving birds data with many fields shouldn't still be about the topojson&d3, it might have something to do with the **CartonDB** library (they did something like hosting geoJSON files on CartonDB, and some sql stuff which I have not figured out how it works yet)
+* weird bug: changed the code structure by separating the css html and js files, a mysterious blue rectangle appeared above the map although I did not add any html/css for that
 
 
 
