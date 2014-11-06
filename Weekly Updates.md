@@ -20,12 +20,14 @@ I added the painting optimization. The big network is slow, but it isn't as slow
 * Experiment with animation
 
 **Report**
-* made a mini animation with made up vectors
 * made arrow with made up coordinates 
-* encountered many problems trying to get the real data out of topoJSON
+* made a mini animation with made up vectors
+* so it is just a problem of getting bird data out
+* BUT : encountered some problems trying to get the real data out of topoJSON
      * took a look at the raw topoJSON file, the geoJSON data with the fields might be lost?
      * it might be encoded like we talked about last time
      * in the Europe bird project, thay involved some sql stuff when dealing with the bird data, that might be what I am lacking -> need help understanding what they did to the bird data 
+* changed the code structure by separating the css html and js files, a mysterious blue rectangle appeared above the map although I did not add any html/css for that
 
 
 
