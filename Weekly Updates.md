@@ -25,7 +25,7 @@ I added the painting optimization. The big network is slow, but it isn't as slow
 * encountered many problems trying to get the real data out of topoJSON
      * took a look at the raw topoJSON file, the geoJSON data with the fields might be lost?
      * it might be encoded like we talked about last time
-     * found the Europe bird project, that involved some sql stuff when dealing with the bird data, that might be what I am lacking -> need help understanding what they did to the bird data 
+     * in the Europe bird project, thay involved some sql stuff when dealing with the bird data, that might be what I am lacking -> need help understanding what they did to the bird data 
 
 
 
