@@ -13,6 +13,15 @@ Fixed the bug! It ended up being a data problem after all. The keys for the node
 I added the painting optimization. The big network is slow, but it isn't as slow now that it doesn't unnecessarily repaint.  
 
 
+## Jingjing
+**ToDo**
+
+* Add arrow to the map for the bird velocity. 
+(draft by Kim)
+
+**Report**
+
+
 # October 23rd to October 29th
 ## Kim 
 **ToDo**  
