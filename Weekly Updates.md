@@ -1,3 +1,18 @@
+# October 30th to November 5th
+## Kim 
+**ToDo**
+
+1. Debug the larger network!
+2. Add painting optimization
+3. Fix the Firefox alerts disabled bug
+
+**Report**
+
+Fixed the bug! It ended up being a data problem after all. The keys for the node entries weren't the same as the NodeIDs in json. While this was not actually the cause of the problem, it was a symptom. I suspect that when I tested the json data file for the nodes in my subnetwork, I thought that the missing nodes were there because there were node entries with those IDs as keys. The data formatting code was adding entries using an incorrect field as the key; it sometimes overwrote previous nodes stored using that key. 
+
+I added the painting optimization. The big network is slow, but it isn't as slow now that it doesn't unnecessarily repaint.  
+
+
 # October 23rd to October 29th
 ## Kim 
 **ToDo**  
