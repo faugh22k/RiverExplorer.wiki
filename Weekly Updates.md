@@ -1,3 +1,27 @@
+# November 6th to November 12th
+## Kim
+**ToDo**
+(expected to flood over into next week)
+1. Figure out why some parts of the network cannot be selected.
+2. Only draw barrier nodes
+   - Add selection and hover listener to stream segments
+   - Make sure segments can produce enough information upon hover
+3. Make pan move along with mouse
+4. Zoom from center instead of top left corner
+5. Check accessibility 
+
+**Report**
+1. Zoom now zooms from... not the left corner, but not center either. 
+   - The problem is that while we set the width and height of our view, this isn't always the actual width and height... the ratios change. Ultimately, we need to look into exactly what is going on with Raphael and svg to determine how the display works. 
+2. Pan is improved slightly, but the same problem as described under zoom applies.
+
+
+## Jingjing
+**ToDo**
+
+**Report**
+
+
 # October 30th to November 5th
 ## Kim 
 **ToDo**
