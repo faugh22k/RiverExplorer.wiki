@@ -6,6 +6,7 @@
 2. Only draw barrier nodes
    - Add selection and hover listener to stream segments
    - Make sure segments can produce enough information upon hover
+
 3. Make pan move along with mouse
 4. Zoom from center instead of top left corner
 5. Check accessibility 
@@ -13,6 +14,7 @@
 **Report**
 1. Zoom now zooms from... not the left corner, but not center either. 
    - The problem is that while we set the width and height of our view, this isn't always the actual width and height... the ratios change. Ultimately, we need to look into exactly what is going on with Raphael and svg to determine how the display works. 
+
 2. Pan is improved slightly, but the same problem as described under zoom applies.
 3. Found the problem with selection!!! 
    - The problem is in our original data. Some nodes can be reached through multiple paths (so they have multiple parents in the original data). This means that the nodes which are reached in multiple ways can never be selected, and neither can any of their descendants. The networks starting from those nodes are always deselected when the website updates the path to the root, and deselects any other networks that branch off.
