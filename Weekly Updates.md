@@ -14,6 +14,7 @@
 5. Check accessibility 
 
 **Report**
+
 1. Zoom now zooms from... not the left corner, but not center either. 
    - The problem is that while we set the width and height of our view, this isn't always the actual width and height... the ratios change. Ultimately, we need to look into exactly what is going on with Raphael and svg to determine how the display works. 
 
