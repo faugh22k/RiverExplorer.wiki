@@ -1,7 +1,9 @@
 # November 6th to November 12th
 ## Kim
 **ToDo**
+
 (expected to flood over into next week)
+
 1. Figure out why some parts of the network cannot be selected.
 2. Only draw barrier nodes
    - Add selection and hover listener to stream segments
