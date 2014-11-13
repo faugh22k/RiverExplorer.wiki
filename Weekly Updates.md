@@ -26,6 +26,7 @@
 **Edit** 
 
 Fixed the behavior of the network when there are multiple paths to nodes: I deselect the entire network, then select the path to the root, and then select the network. This does feel a bit less intelligent than the previous approach, but it does work. 
+Note: both paths to the root are not necessarily marked: nodes only have one stored parent, even if there are actually multiple in the data. As a result, only the path to the root that goes through the stored parent is marked. 
 
 
 ## Jingjing
