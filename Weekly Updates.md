@@ -6,8 +6,8 @@
 
 1. Figure out why some parts of the network cannot be selected.
 2. Only draw barrier nodes
-   - Add selection and hover listener to stream segments
-   - Make sure segments can produce enough information upon hover
+   * Add selection and hover listener to stream segments
+   * Make sure segments can produce enough information upon hover
 
 3. Make pan move along with mouse
 4. Zoom from center instead of top left corner
