@@ -32,18 +32,18 @@
 * **Retrieving Data**
 * Contacted CartoDB team: they replied that CartoDB does not interact with local data, it visualizes data that is hosted in the cloud
 * Managed to add a CartoDB layer to the basemap, but then realized that CartoDB does not handle animation(it can blink on the spot but does not move around). Here are the problems with using CartoDB:
-         * seems like getting data from CartoDB needs some sql manipulation( which I still don't understand -.- )
-         * Studied the code of the euro team, they are using CartoDB just as an database, not using CartoDB libraries to draw anything.
-         * CartoDB and my d3 map are using different scale and coordinates -> Needed a lot of hack and hardcoding to make them align, and zooming only works on one of them so once changed they are out of sync again. 
+         **  seems like getting data from CartoDB needs some sql manipulation( which I still don't understand -.- )
+         **  Studied the code of the euro team, they are using CartoDB just as an database, not using CartoDB libraries to draw anything.
+         **  CartoDB and my d3 map are using different scale and coordinates -> Needed a lot of hack and hardcoding to make them align, and zooming only works on one of them so once changed they are out of sync again. 
 * Loaded and parsed geojson file directly from local directory, looks like it is ready to use. Couldn't test because of a little(big?) bug with animation.
 
 * Two possible directions for next step regarding getting data:
-               1. get from cartoDB server
+               * 1. get from cartoDB server
                      * advantage is less modification is needed on the working code of the Europe Bird project
                      * disadvantages are 1) need to learn how sql works(or this is actually a good thing to learn) might take up more time. 2) need to upload all data to cartoDB in the future might be a pain.
-               2. get data directly by parsing local json file
-                     * advantage is this saves lots of work of going through the server
-                     * disadvantages are need to modify lots of the working code / draw from scratch i.e. a lot more exploration/experimenting needed   
+               * 2. get data directly by parsing local json file
+                     **  advantage is this saves lots of work of going through the server
+                     **  disadvantages are need to modify lots of the working code / draw from scratch i.e. a lot more exploration/experimenting needed   
 
 * **Animation**
 * Got rid of the weird rectangle on top of the map, by reorganizing the html (didn't add or delete anything though which is weird)
