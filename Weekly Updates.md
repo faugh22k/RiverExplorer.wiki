@@ -24,6 +24,7 @@
    - Right now, the website sets the display to a zoomed-in view of the problem section. 
 
 **Edit** 
+
 Fixed the behavior of the network when there are multiple paths to nodes: I deselect the entire network, then select the path to the root, and then select the network. This does feel a bit less intelligent than the previous approach, but it does work. 
 
 
