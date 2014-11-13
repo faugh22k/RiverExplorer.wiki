@@ -1,3 +1,14 @@
+# November 13th to November 19th
+## Kim
+**ToDo**
+
+**Report**
+
+## Jingjing
+**ToDo**
+
+**Report**
+
 # November 6th to November 12th
 ## Kim
 **ToDo**
