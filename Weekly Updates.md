@@ -23,8 +23,7 @@
    - I switched the order of sub-network selection and path-to-root-selection/deselection of everything else (to do the selection after the path-to-root-/deselection). This is not a thorough workaround: the path the the root is no longer completely shown. We could deselect based on asking nodes if they have a given descendent, but this feels very inefficient.
    - Right now, the website sets the display to a zoomed-in view of the problem section. 
 
-****EDIT****
-
+**Edit** 
 Fixed the behavior of the network when there are multiple paths to nodes: I deselect the entire network, then select the path to the root, and then select the network. This does feel a bit less intelligent than the previous approach, but it does work. 
 
 
