@@ -62,7 +62,7 @@
 
 * Trying to modify on existing animation structure of euro bird, as building from scratch might take too much time (they took code from the Japan project, and using sql to get data, I think it's more efficient to modify from end product rather than build step by step from zero.)
 
-* Stuck on a syntax _basemap.bbox_, this syntax worked fine for the Europe project, they didn't define it anywhere looks like a built in syntax to get bounding box. But in my code it is complaining undefined. SO I searched for bounding box, all online resources say that getBBox() can be called on svg element, and when I tried it throws some kind of exception and that method is ignored, which resulted in subsequent methods are all not working.
+* Stuck on a syntax _basemap.bbox_, this syntax worked fine for the Europe project, they didn't define it anywhere looks like a built in syntax to get bounding box. But in my code it is complaining undefined. So I searched for bounding box, all online resources say that getBBox() can be called on svg element, and when I tried it throws some kind of exception and that method is ignored, which resulted in subsequent methods are all not working.
 
 * **Next Step**
 * I figured that it was not very structured to be experimenting on both animation on basemap and data retrieval at the same time. 
