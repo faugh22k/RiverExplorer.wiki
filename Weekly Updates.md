@@ -2,12 +2,19 @@
 ## Kim
 **ToDo**
 
+* Only draw barrier nodes
+   * Add selection and hover listener to stream segments
+   * Make sure segments can produce enough information upon hover
+* Experiment with modifying svg directly in order to transform
+* Look into Raphael set for grouping elements, in order to add transform attribute to the set.  
+
 **Report**
 
 ## Jingjing
 **ToDo**
 * Trace through the puzzle
 * figure out where points are updated
+
 **Report**
 
 # November 6th to November 12th
