@@ -21,6 +21,7 @@
 3. Found the problem with selection!!! 
    - The problem is in our original data. Some nodes can be reached through multiple paths (so they have multiple parents in the original data). This means that the nodes which are reached in multiple ways can never be selected, and neither can any of their descendants. The networks starting from those nodes are always deselected when the website updates the path to the root, and deselects any other networks that branch off.
    - I switched the order of sub-network selection and path-to-root-selection/deselection of everything else (to do the selection after the path-to-root-/deselection). This is not a thorough workaround: the path the the root is no longer completely shown. We could deselect based on asking nodes if they have a given descendent, but this feels very inefficient.
+   - Right now, the website sets the display to a zoomed-in view of the problem section. 
 
 
 ## Jingjing
