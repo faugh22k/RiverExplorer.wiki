@@ -7,6 +7,8 @@
    * Make sure segments can produce enough information upon hover
 * Experiment with modifying svg directly in order to transform
 * Look into Raphael set for grouping elements, in order to add transform attribute to the set.  
+* Flip river network (in json data processing)
+* Fix alerts when suppressed (Firefox) 
 
 **Report**
 
