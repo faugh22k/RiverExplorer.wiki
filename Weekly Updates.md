@@ -33,7 +33,6 @@
 * Contacted CartoDB team: they replied that CartoDB does not interact with local data, it visualizes data that is hosted in the cloud.
 
 * Managed to add a CartoDB layer to the basemap, but then realized that CartoDB does not really handle animation(it can blink on the spot but does not move around). Here are the problems with using CartoDB:
-
     * seems like getting data from CartoDB needs some sql manipulation( which I still don't understand -.- )
 
     * Studied the code of the euro team, they are using CartoDB just as an database, not using CartoDB libraries to draw anything.
@@ -43,7 +42,6 @@
 * Loaded and parsed geojson file directly from local directory, looks like it is ready to use. Couldn't test because of a little(big?) bug with animation.
 
 * Two possible directions for next step regarding getting data:
-
       * get from cartoDB server 
 
             * less modification is needed on the working code of the Europe Bird project
@@ -59,12 +57,17 @@
             * but need to modify lots of the working code / draw from scratch i.e. a lot more exploration/experimenting needed   
 
 * **Animation**
+
 * Got rid of the weird rectangle on top of the map, by reorganizing the html (didn't add or delete anything though which is weird)
+
 * Trying to modify on existing animation structure of euro bird, as building from scratch might take too much time (they took code from the Japan project, and using sql to get data, I think it's more efficient to modify from end product rather than build step by step from zero.)
+
 * Stuck on a syntax _basemap.bbox_, this syntax worked fine for the Europe project, they didn't define it anywhere looks like a built in syntax to get bounding box. But in my code it is complaining undefined. SO I searched for bounding box, all online resources say that getBBox() can be called on svg element, and when I tried it throws some kind of exception and that method is ignored, which resulted in subsequent methods are all not working.
 
 * **Next Step**
-* I figured that it was not very structured to be experimenting on both animation on basemap and data retrieval at the same time. So I think i better work on animate on mock bird data on my basemap as next step, once that is working, then I will be able to test whether real data retrieval is working or not.
+* I figured that it was not very structured to be experimenting on both animation on basemap and data retrieval at the same time. 
+* So I think i better work on animate on mock bird data on my basemap as next step, once that is working, then I will be able to test whether real data retrieval is working or not.
+
 * Need to discuss whether to go in the direction of server data or local data given the tradeoffs.
 
 
