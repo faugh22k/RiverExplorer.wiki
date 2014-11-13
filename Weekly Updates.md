@@ -41,11 +41,11 @@
 
 * Two possible directions for next step regarding getting data:
 
-            *  get from cartoDB server 
+            - get from cartoDB server 
                    - advantage is less modification is needed on the working code of the Europe Bird project
                    - disadvantages are 1) need to learn how sql works(or this is actually a good thing to learn) might take up more time. 2) need to upload all data to cartoDB in the future might be a pain.
 
-             *  get data directly by parsing local json file
+            - get data directly by parsing local json file
                    - advantage is this saves lots of work of going through the server
                    - disadvantages are need to modify lots of the working code / draw from scratch i.e. a lot more exploration/experimenting needed   
 
