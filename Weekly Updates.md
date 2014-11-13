@@ -77,7 +77,13 @@ Note: both paths to the root are no marked: nodes only have one stored parent, e
 
 * Need to discuss whether to go in the direction of server data or local data given the tradeoffs.
 
+* **UPDATE** 
 
+* Fixed the bbox bug (by hacking): walked through their github commits, and found out that at one point their topojson file suddenly got 1 more field called bbox, the numbers look like the left bottom corner lat-long of belgium and top right lat-long of Netherland. So I hard coded in bbox with lat-long of our radar region. 
+
+* I fed the interpolate method with a set of fake data(made an array of a few rows), and now there are dots flying on our basemap!
+
+* Intercepted the sql request and saved the data they got back, next step is to somehow make our data look like that, basically rows of the fields, come in a few rows at a time.
 
 
 # October 30th to November 5th
