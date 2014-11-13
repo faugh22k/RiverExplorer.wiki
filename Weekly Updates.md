@@ -6,7 +6,8 @@
 
 ## Jingjing
 **ToDo**
-
+* Trace through the puzzle
+* figure out where points are updated
 **Report**
 
 # November 6th to November 12th
