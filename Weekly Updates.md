@@ -29,7 +29,7 @@
 
 * So points are updated "wave by wave", kind of..
 
-* When the code requests data from server, it gets back 5 rows, so we need to feed in data in a similar way, a few rows a time according to the time difference we want, then the current calculation should still work.
+* When the code requests data from server, it gets back 5 rows, so we need to feed in data in a similar way, a few rows a time according to the time difference we want, then the current calculation should still work. But still need to figure out how to feed in / replace the requesting data part of code.
 
 # November 6th to November 12th
 ## Kim
