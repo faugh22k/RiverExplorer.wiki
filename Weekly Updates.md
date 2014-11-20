@@ -12,6 +12,16 @@
 
 **Report**
 
+* Now only draw barrier nodes and the root node
+  * added click and hover listener to streams
+  * kept click and hover on the barrier nodes
+  * added new method to format information text for streams
+* Worked on alerts problem
+  * added our custom alerts function
+  * added browser detection
+  * have not found out how to determine whether alerts are disabled
+  * added variable to turn off alerts: one can set it in one place if planning to disable alerts and run in firefox. (temporary measure)
+
 ## Jingjing
 **ToDo**
 * Trace through the puzzle
