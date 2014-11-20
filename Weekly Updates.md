@@ -27,7 +27,7 @@
   * since we are supplying the same fake data every time, the only vector that is produced every time is [-4.46, -9.88] which makes sense according to the dots direction we saw on the map(towards top left), the value is kind of big, that's why the points appear to be rushing to the top left corner.
 
 
-* So points are updated "wave by wave"
+* So points are used to create vectors, and one vector together with the next one are used for particle updates. They are updated "wave by wave". And points and particles are not the same thing.
 
 * When the code requests data from server, it gets back 5 rows, so we need to feed in data in a similar way, a few rows a time according to the time difference we want, then the current calculation should still work. But still need to figure out how to feed in / replace the requesting data part of code.
 
