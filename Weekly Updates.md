@@ -19,14 +19,16 @@
 
 **Report**
 * Figured out why we only have one vector showing
+
           * the interpolate method returns a vector using all of the data in one input, so we get one vector
-                * it uses the bunch of points, and performs inverse distance weighting, which basically produces values for unknown points on the map using knn, and by putting a weighted mean force on the known ones(through some magic complicated formula). 
+          * it uses the bunch of points, and performs inverse distance weighting, which basically produces values for unknown points on the map using knn, and by putting a weighted mean force on the known ones(through some magic complicated formula). 
           * then it takes another bunch of input, and produces a new vector
           * then it fades the old particle, and drawing particle with new vector
           * since we are supplying the same fake data every time, the only vector that is produced every time is [] 
 -4.46, -9.88] which makes sense according to the dots direction we saw on the map(towards top left), the value is kind of big, that's why the points appear to be rushing to the top left corner.
 
 * So points are updated "wave by wave", kind of..
+
 * When the code requests data from server, it gets back 5 rows, so we need to feed in data in a similar way, a few rows a time according to the time difference we want, then the current calculation should still work.
 
 # November 6th to November 12th
