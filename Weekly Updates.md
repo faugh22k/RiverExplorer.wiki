@@ -19,7 +19,8 @@
 
 **Report**
 * Figured out why we only have one vector showing
-          * the interpolate method returns a vector using all of the data in one input, so we get one vector
+
+-the interpolate method returns a vector using all of the data in one input, so we get one vector
           * it uses the bunch of points, and performs inverse distance weighting, which basically produces values for unknown points on the map using knn, and by putting a weighted mean force on the known ones(through some magic complicated formula). 
           * then it takes another bunch of input, and produces a new vector
           * then it fades the old particle, and drawing particle with new vector
