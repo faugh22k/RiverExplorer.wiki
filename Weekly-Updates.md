@@ -5,6 +5,7 @@
    * Rework accessibility calculations to only need recalculation when barrier passabilities are changed (as actions are taken)
    * Collect solution information to check whether our accessibility is too high
    * Refresh memory on the multiple-paths to node tie-breaking problem
+
 **Report**
 
 ## Jingjing
