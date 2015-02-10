@@ -1,8 +1,15 @@
 # February 10th to February 17th
-## Jingjing
+## Kim
 **ToDo**
-http://www.infoq.com/news/2014/05/promises-javascript
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+**Report**
+## Jingjing
+
+**ToDo**
+   * Learn about promises and when.js
+      * http://www.infoq.com/news/2014/05/promises-javascript
+      * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+**Report**
 
 # February 4th to February 10th
 ## Kim
