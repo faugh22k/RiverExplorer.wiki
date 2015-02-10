@@ -6,9 +6,10 @@
 
 ## Jingjing
 **ToDo**
-
+  * Build Design Documentation from code
 **Report**
-
+  * Created classes diagrams (functions and relations)
+  
 
 # November 13th to November 19th
 ## Kim
