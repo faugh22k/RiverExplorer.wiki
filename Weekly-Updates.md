@@ -2,7 +2,7 @@
 ## Jingjing
 **ToDo**
 http://www.infoq.com/news/2014/05/promises-javascript
-
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 # February 4th to February 10th
 ## Kim
