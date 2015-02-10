@@ -1,3 +1,9 @@
+# February 10th to February 17th
+## Jingjing
+**ToDo**
+http://www.infoq.com/news/2014/05/promises-javascript
+
+
 # February 4th to February 10th
 ## Kim
 **ToDo**
