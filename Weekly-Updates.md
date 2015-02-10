@@ -5,6 +5,7 @@
       * Determine which areas of code are most time consuming
       * Work towards improving them
    * Add svg transform elements to manually control pan and zoom (instead of using Raphael)
+
 **Report**
 
 ## Jingjing
