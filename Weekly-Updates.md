@@ -9,7 +9,9 @@
   * Build Design Documentation from code
 
 **Report**
-  * Created class diagrams (functions and relations)
+  * Tried to debug the JQuery bug, tried a few script links. Found online there are some similar cases but their solution did not work for me. It's still undefined.
+  * Created class structure documentation (functions and descriptions)
+  * Created a call sequence draft (hand drawn version)
   
 
 # November 13th to November 19th
