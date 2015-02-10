@@ -21,7 +21,7 @@
 
 **Report**
    * Added svg elements for zoom and pan! 
-      * There are now two svg transform elements that wrap around the stream and node drawings
+      * There are now two svg transform elements that wrap directly around the stream and node drawings
       * Zoom and Pan update the transform attribute
       * Zoom is not yet from center
       * Pan lags behind mouse movement
