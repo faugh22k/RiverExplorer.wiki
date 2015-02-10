@@ -7,6 +7,17 @@
    * Add svg transform elements to manually control pan and zoom (instead of using Raphael)
 
 **Report**
+   * Added svg elements for zoom and pan! 
+      * There are now two svg transform elements that wrap around the stream and node drawings
+      * Zoom and Pan update the transform attribute
+      * Zoom is not yet from center
+      * Pan lags behind mouse movement
+      * Pan and Zoom and now much faster! 
+         * Some of the display is different; raphael was tweaking settings as we zoomed in and out
+   * Ran Chrome profiling tool
+      * Many of the top functions are Raphael
+      * Copied order of NetworkExplorer functions
+         * Many have a warning next to them: ForInStatement not optimized
 
 ## Jingjing
 **ToDo**
