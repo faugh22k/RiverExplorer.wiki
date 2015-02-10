@@ -1,7 +1,12 @@
 # February 10th to February 17th
 ## Kim
 **ToDo**
+   * Write test to see how much time might be saved by reworking recursive functions into ones using a loop. 
+   * Rework accessibility calculations to only need recalculation when barrier passabilities are changed (as actions are taken)
+   * Collect solution information to check whether our accessibility is too high
+   * Refresh memory on the multiple-paths to node tie-breaking problem
 **Report**
+
 ## Jingjing
 
 **ToDo**
