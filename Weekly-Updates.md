@@ -19,6 +19,12 @@
          * The idea is to have each node store the product of all the barriers' passabilities on the path to the root. This way, we can avoid recalculating accessibility when the selected parts of the network change. We would only need to recalculate when we change the actions taken at different barriers. 
          * In practice, I think adding this optimization involves tweaking our paint function. If so, this will be done differently based upon whether we keep or remove the recursion. 
 
+   * Multiple paths to the Node: 
+      * (summary of current situation)
+      * Xiaojian sent us a description of the way a tree is extracted from the not-quite-tree network. 
+      * Since it would be possibly error-prone to mimic to mimic the algorithm code (especially with extracting subnetworks) we decided it would be best to have the algorithm's tree printed out directly.
+      * Xiaojian sent us a file with parent children information: now we need to incorporate the structure into our code. (I'm thinking it would be better to use another python pre-processing script for this)
+
 ## Jingjing
 
 **ToDo**
