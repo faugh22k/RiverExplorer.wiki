@@ -7,13 +7,14 @@
    * Refresh memory on the multiple-paths to node tie-breaking problem
 
 **Report**
-   1. Recursive vs Loop:
+   * Recursive vs Loop:
       * I wrote javascript code that compares the time of looping 10,000 times to the time of recursing 10,000 times. (in milliseconds)
          * Average Time (10,000 repetitions)
             * Loop: 0.0795  
             * Recurse: 0.1040  
             * Difference: 0.0244    
-   2. I started updating the accessibility calculation.
+
+   * I started updating the accessibility calculation.
       * I think it makes sense to continue this after we've decided whether it is worth it to switch our recursive functions into non-recursive ones. 
          * The idea is to have each node store the product of all the barriers' passabilities on the path to the root. This way, we can avoid recalculating accessibility when the selected parts of the network change. We would only need to recalculate when we change the actions taken at different barriers. 
          * In practice, I think adding this optimization involves tweaking our paint function. If so, this will be done differently based upon whether we keep or remove the recursion. 
