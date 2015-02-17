@@ -10,9 +10,9 @@
    * Recursive vs Loop:
       * I wrote javascript code that compares the time of looping 10,000 times to the time of recursing 10,000 times. (in milliseconds)
          * Average Time (10,000 repetitions)
-            * _Loop_: 0.0795
-            * _Recurse_: 0.1040
-            * _Difference_: 0.0244 
+            * Loop:       0.0795 
+            * Recurse:    0.1040 
+            * Difference: 0.0244  
 
 ## Jingjing
 
