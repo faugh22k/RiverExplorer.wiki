@@ -32,6 +32,16 @@
       * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
 **Report**
+    * Summary (what I understood, might not be exact, but enough for the project)
+*The Promise is a 'place holder' for a future value, not known when the promise is created. We can associate handlers to an asynchronous events which will return values at some point later.  
+*Thus, asynchronous methods return values immediately like synchronous methods: instead of a real value, it returns a promise, this promise will have a value at some point in the future, now it's like return var value="unknown, i ll tell my handlers when I am a real value".
+    * kind of like event listeners, we can associate functions when promise gets back something, then do something.  promise.then(function1, function2). function1 runs when promise becomes the right value, function2 runs when promise becomes an error.
+    * each promise needs two functions associated with it, one for success handling(handle the desired value), another for error handling.
+	-> DIFFERENCE: events can keep happening and keep being handled, one promise only success/fail once.
+
+-> even when we add the "promise listener" when event already happened, the handler will still be called
+
+* Detailed notes in my oneNote notebook, not sure where to upload keeping it there to organize
 
 # February 4th to February 10th
 ## Kim
