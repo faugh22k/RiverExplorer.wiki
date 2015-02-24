@@ -25,10 +25,8 @@
 **Report**
 
     * The code basically uses when.js to sort the task order i.e the task dependency tree, basically promise.then.       
-    * The part where it calls to radar server to get data uses when.defer().
-         
-              * when.defer() gives back a var usually called deferred, it is a computation(a group of a few steps) that is initially incomplete when declared. Usually this group of steps contain something async, they complete at some point later. This deferred typically has a single producer and some consumers. The producer gives the result of the whole group of steps, producer is usually the same component that created the Deferred. A consumer observes the result of the computation.
-   
+    * The part where it calls to radar server to get data uses when.defer().         
+              * when.defer() gives back a var usually called deferred, it is a computation(a group of a few steps) that is initially incomplete when declared. Usually this group of steps contain something async, they complete at some point later. This deferred typically has a single producer and some consumers. The producer gives the result of the whole group of steps, producer is usually the same component that created the Deferred. A consumer observes the result of the computation.   
               * In the code, updateRadarData returns d.promise, and it is not used anywhere, I feel we should be able to take out the server call and read in data directly from local json data. This should be the next experiment.
 
 * Got rid of the JQuery bug! Although I do not know how it is gone (like I do not know why it happened since I did not change anything and suddenly it appeared). I was randomly substituting everything syntax I found for reading JSON and somehow when I returned to the original code ( which worked initially and stopped working ), it decided to work again...So I am able to query JSON again yayy
