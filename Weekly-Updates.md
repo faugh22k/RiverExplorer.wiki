@@ -15,6 +15,7 @@
       * new results: 
          * [original accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZYjFwZ2FwNGpsVnc/view?usp=sharing)
          * [improved accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZV1NUaWRyb3hpSEk/view?usp=sharing)
+   * Pan now follows the mouse movement much more closely, and Zoom zooms from just about center. 
 
 ## Jingjing
 **ToDo**
