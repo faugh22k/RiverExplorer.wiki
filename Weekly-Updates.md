@@ -13,8 +13,8 @@
       * After checking that there were indeed dams in our original data files, I combed through the script that extracts a subnetwork from the original files.
          * I found that our subnetwork extraction script **paired nodes to barriers incorrectly**, resulting in far higher passabilities.
       * new results: 
-         * ![original accessibility](https://drive.google.com/file/d/0B9J8fUPP2SzZYjFwZ2FwNGpsVnc/view?usp=sharing)
-         * ![improved accessibility](https://drive.google.com/file/d/0B9J8fUPP2SzZeUs1dDFnV3NUdUE/view?usp=sharing)
+         * [original accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZYjFwZ2FwNGpsVnc/view?usp=sharing)
+         * [improved accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZV1NUaWRyb3hpSEk/view?usp=sharing)
 
 ## Jingjing
 **ToDo**
