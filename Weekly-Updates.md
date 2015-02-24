@@ -1,9 +1,9 @@
 # February 17th to February 24th
 ## Kim
 **ToDo**
-1. Investigate accessibility correctness
-2. Make translate move with mouse
-3. Zoom from center, not top left corner 
+   * Investigate accessibility correctness
+   * Make translate move with mouse
+   * Zoom from center, not top left corner  
 
 **Report**
 
