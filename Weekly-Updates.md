@@ -2,10 +2,16 @@
 ## Kim
 **ToDo**
    * Investigate accessibility correctness
+      * if investigation leaves time, finish reworking accessibility calculations
    * Make translate move with mouse
    * Zoom from center, not top left corner  
 
 **Report**
+   * Finally tracked down the source of our not-sure-if-it-was-there bug!
+      * I discovered that we had absolutely no dams in our network (in the website)
+      * Our json file also had no dams, nor did our extracted network files (the ones that are converted to json)
+      * After checking that there were indeed dams in our original data files, I combed through the script that extracts a subnetwork from the original files.
+         * I found that it paired nodes to barriers incorrectly
 
 ## Jingjing
 **ToDo**
