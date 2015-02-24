@@ -48,6 +48,8 @@
 
 * Detailed notes in my oneNote notebook, not sure where to upload keeping it there to organize
 
+* Before promise became available in Javascript, it was available in forms of libraries like when.js. when.js basically does what was mentioned above. It has many more handling functions, like when promises ready, when any promises ready etc. The only thing that is used in bird.js is just when.then.
+
 # February 4th to February 10th
 ## Kim
 **ToDo**
