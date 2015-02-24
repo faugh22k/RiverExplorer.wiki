@@ -11,7 +11,7 @@
       * I discovered that we had absolutely no dams in our network (in the website)
       * Our json file also had no dams, nor did our extracted network files (the ones that are converted to json)
       * After checking that there were indeed dams in our original data files, I combed through the script that extracts a subnetwork from the original files.
-         * I found that our subnetwork extraction script **paired nodes to barriers incorrectly**, resulting in far higher passabilities.
+         * I found that our **subnetwork extraction script paired nodes to barriers incorrectly**, resulting in far higher passabilities.
       * new results: 
          * [original accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZYjFwZ2FwNGpsVnc/view?usp=sharing)
          * [improved accessibility image](https://drive.google.com/file/d/0B9J8fUPP2SzZV1NUaWRyb3hpSEk/view?usp=sharing)
