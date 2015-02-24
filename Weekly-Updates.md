@@ -14,7 +14,7 @@
          * I found that our subnetwork extraction script **paired nodes to barriers incorrectly**, resulting in far higher passabilities.
       * new results: 
          * ![original accessibility](https://drive.google.com/file/d/0B9J8fUPP2SzZYjFwZ2FwNGpsVnc/view?usp=sharing)
-         * ![improved accessibility](https://drive.google.com/a/mtholyoke.edu/#folders/0B9J8fUPP2SzZSzkwbE5odW9ZTlU)
+         * ![improved accessibility](https://drive.google.com/file/d/0B9J8fUPP2SzZeUs1dDFnV3NUdUE/view?usp=sharing)
 
 ## Jingjing
 **ToDo**
