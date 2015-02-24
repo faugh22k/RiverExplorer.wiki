@@ -23,7 +23,6 @@
 * Figure out what to do next
 
 **Report**
-
     * The code basically uses when.js to sort the task order i.e the task dependency tree, basically promise.then.       
     * The part where it calls to radar server to get data uses when.defer().         
       * when.defer() gives back a var usually called deferred, it is a computation(a group of a few steps) that is initially incomplete when declared. Usually this group of steps contain something async, they complete at some point later. This deferred typically has a single producer and some consumers. The producer gives the result of the whole group of steps, producer is usually the same component that created the Deferred. A consumer observes the result of the computation.   
