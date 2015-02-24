@@ -27,13 +27,14 @@
 * The code basically uses when.js to sort the task order i.e the task dependency tree, basically promise.then.       
 * The part where it calls to radar server to get data uses when.defer().         
       * when.defer() gives back a var usually called deferred, it is a computation(a group of a few steps) that is initially incomplete when declared. Usually this group of steps contain something async, they complete at some point later. This deferred typically has a single producer and some consumers. The producer gives the result of the whole group of steps, producer is usually the same component that created the Deferred. A consumer observes the result of the computation.   
-       * In the code, updateRadarData returns d.promise, and it is not used anywhere, I feel we should be able to take out the server call and read in data directly from local json data. This should be the next experiment.
+       * In the code, updateRadarData returns d.promise, and it is not used anywhere, I feel we should be able to take out the server call and read in data directly from local json data. This should be the next experiment (planned to experiment on this, but stuck on a new bug that appeared after the JQuery bug is fixed sigh)
 
-* Got rid of the JQuery bug! Although I do not know how it is gone (like I do not know why it happened since I did not change anything and suddenly it appeared). I was randomly substituting everything syntax I found for reading JSON and somehow when I returned to the original code ( which worked initially and stopped working ), it decided to work again...So I am able to query JSON again yayy
+* Fixed(?) the JQuery bug!! I tried all kinds of syntax I found for querying JSON, and different versions of JQuery link and somehow when I returned to the original code ( which worked initially and stopped working ), it decided to work again...So I am able to query JSON again yayy~~
 
-* Then ... the syntax for accessing JSON content (which I found in all tutorials, and used to work), stopped working....-> the next mysterious bug to solve
+* Then ... the syntax for accessing JSON content (which I found in all tutorials, and worked before the JQuery bug), stopped working. Now I can have the JSON object, but can't extract its specific contents ....-> the next mysterious bug to solve
 
-* Next steps: 1, get rid of the mysterious bug so that JSON elements can be accessed. 2, when 1 is done, remove server calls, and take out unused promises.
+* Next steps: 1, fix the mysterious bug so that JSON elements can be accessed. 
+              2, when 1 is done, remove server calls, and take out unused promises.
 
 
 # February 10th to February 17th
