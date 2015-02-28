@@ -1,6 +1,12 @@
 # February 25th to March 3rd
 ## Kim
 **ToDo**
+   * Refine colors/overall display
+      * Have different colors for: dams, crossings, action taken at dam, action taken at crossing
+      * Consider decreasing stream width when deselected
+      * Draw border around map area
+   * Add events to map area instead of entire window
+      * (only zoom/pan when the mouse is inside the map area)
 
 **Report**
 
