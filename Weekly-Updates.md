@@ -9,6 +9,20 @@
       * (only zoom/pan when the mouse is inside the map area)
 
 **Report**
+   * Changes to display:
+      * Updated colors: 
+         * (no action, action)
+         * Crossings: yellow, turquoise 
+         * Dams: orange, green
+      * Streams draw slightly thinner when deselected
+      * Barrier nodes draw larger than crossings
+      * Draw border around canvas area
+         * Apparently the canvas element and the svg one do not entirely line up
+            * The right-most side extends past the drawing area 
+   * Events and stealing them from the user
+      * Added check for command and control keys so that we steal fewer actions.
+      * Switching the event listeners themselves is still on the agenda 
+
 
 ## Jingjing
 **ToDo**
