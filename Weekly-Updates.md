@@ -9,14 +9,20 @@
     
 * look into how to extract and feed data
 * make animation based on our csv data
+* remove unnecessary server calls
 
 **Report**
 
 * added calculation for u v based on direction and speed
 * extracted 4 rows of data per wave and fed into the interpolate function
 * there is now animation based on our data yay!
+* I also removed the server call.
+    * at first I was trying to for the deferred promise to return success, so that later animation can coninue
+    * that did not work as the promise, not exactly sure why, but the thing promise returns does not trigger later cycles
+    * then I created a new promise each time and return that instead.And it worked! Now animation starts without server calls
+
 * the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
-* I also tried to remove the server call, and force the promise to return. But currently without the server call the promise is not returning properly thus further animation is stopped after the first round of data. So need to look at why that is the case.
+
 
 
 # February 25th to March 3rd
