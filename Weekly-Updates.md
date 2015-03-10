@@ -16,7 +16,7 @@
 * extracted 4 rows of data per wave and fed into the interpolate function
 * there is now animation based on our data yay!
 * the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
-* loading and sorting of the csv file is taking a bit too long, need to optimize that too
+* I also tried to remove the server call, and force the promise to return. But currently without the server call the promise is not returning properly thus further animation is stopped after the first round of data. So need to look at why that is the case.
 
 
 # February 25th to March 3rd
