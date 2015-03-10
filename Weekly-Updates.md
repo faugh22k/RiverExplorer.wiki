@@ -16,6 +16,7 @@
 * extracted 4 rows of data per wave and fed into the interpolate function
 * there is now animation based on our data yay!
 * the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
+* loading and sorting of the csv file is taking a bit too long, need to optimize that too
 
 
 # February 25th to March 3rd
