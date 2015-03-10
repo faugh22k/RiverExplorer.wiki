@@ -6,10 +6,12 @@
 ## Jingjing
 
 **ToDo**
-    * look into how to extract and feed data
-    * make animation based on our csv data
+    
+* look into how to extract and feed data
+* make animation based on our csv data
 
 **Report**
+
     * added calculation for u v based on direction and speed
     * extracted 4 rows of data per wave and fed into the interpolate function
     * there is now animation based on our data yay!
