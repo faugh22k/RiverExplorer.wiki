@@ -17,9 +17,9 @@
 * extracted 4 rows of data per wave and fed into the interpolate function
 * there is now animation based on our data yay!
 * I also removed the server call.
-    * at first I was trying to for the deferred promise to return success, so that later animation can coninue
-    * that did not work as the promise, not exactly sure why, but the thing promise returns does not trigger later cycles
-    * then I created a new promise each time and return that instead.And it worked! Now animation starts without server calls
+    * at first I was trying to force the deferred promise to return 'success', so that later animation can continue
+    * that did not work, not exactly sure why, but the promise returns does not trigger later cycles
+    * then I created a new dummy promise each time and return that instead.And it worked! Now animation starts without server calls
 
 * the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
 
