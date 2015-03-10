@@ -1,7 +1,18 @@
 # March 4th to March 10rd
 ## Kim
 **ToDo**
+* Make Pan and Zoom as perfect as possible
+   * This is a high priority because it makes a big difference when interacting with the network
+* Make Canvas border appear around entire network drawing area
+* Transfer events to svg area instead of whole page
+* Continue tweaking colors
+* general aim: tidy up all loose ends so we can create a branch with an initial version
+
 **Report**
+* Pan now moves with the mouse perfectly!
+   * It does take a little longer to move than the mouse does, but the mouse ends up in the same position relative to the network as before the drag. 
+* Border is not around entire network area
+* Zoom is complicated and finicky: it's very important to user experience so fighting with zoom has taken up most of my week. The best I've gotten thus far is having it zoom from the top left corner of the current display area. Getting it to zoom from the center should be easy, but due to svg/network coordinate relations, we get some very strange results.  
 
 ## Jingjing
 
