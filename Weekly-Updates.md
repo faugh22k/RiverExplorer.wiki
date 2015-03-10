@@ -21,7 +21,7 @@
     * that did not work, not exactly sure why, but the promise returns does not trigger later cycles
     * then I created a new dummy promise each time and return that instead.And it worked! Now animation starts without server calls
 
-* the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
+* the bird moving pattern looks ... very interesting, looks like our birds are so much more active than the European ones. There is probably something wrong with my vector calculation, need to confirm what exactly the data units/meanings are.
 
 
 
