@@ -32,6 +32,8 @@
 **Report**
   * The JSON object bug is still there
   * Managed to load csv and sort according to time
+      * added the library for handling csv files
+      * added the function to compare entries, used in the sorting function
 
 # February 17th to February 24th
 ## Kim
