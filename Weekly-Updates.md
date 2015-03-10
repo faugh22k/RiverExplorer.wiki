@@ -1,3 +1,20 @@
+# March 4th to March 10rd
+## Kim
+**ToDo**
+**Report**
+
+## Jingjing
+**ToDo**
+    * look into how to extract and feed data
+    * make animation based on our csv data
+
+**Report**
+    * added calculation for u v based on direction and speed
+    * extracted 4 rows of data per wave and fed into the interpolate function
+    * there is now animation based on our data yay!
+    * the bird moving pattern looks weird, probably something wrong with my calculation, need to confirm what exactly the data units/meanings are.
+
+
 # February 25th to March 3rd
 ## Kim
 **ToDo**
