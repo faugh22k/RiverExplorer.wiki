@@ -1,4 +1,4 @@
-# March 11th to March 24th (+ Spring break)
+# March 11th to March 24th (+ Spring Break)
 ## Kim
 **ToDo**
 
