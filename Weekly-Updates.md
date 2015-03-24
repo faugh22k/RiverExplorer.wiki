@@ -5,8 +5,16 @@
 **Report**
 ## Jingjing
 **ToDo**
+Explore the following see what can be done first
+*reflect the change in number of birds
+*show wind particles separately/as background
+*fix dates
 
 **Report**
+* The animation is now updating the particle number shown on map to reflect the "tot_refl_med_nomask", using arbitrary proportion for now
+* Filtered out wind data
+* Tried to draw a separate set of wind particles, not successful yet, need to think more about where to start separating the bird/wind data. Right now, I am separating them by reading and checking each row. I feel there might be something that can be done when processing the csv file at the very beginning.
+* Not sure how the dates work exactly, need to go through code more when moving on to this task.
 
 # March 4th to March 10rd
 ## Kim
