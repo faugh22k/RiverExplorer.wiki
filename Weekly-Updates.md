@@ -1,8 +1,19 @@
 # March 11th to March 24th (+ Spring Break)
 ## Kim
 **ToDo**
+* Zoom zoom zoom zoom zoom
 
 **Report**
+* Zoom is better--it almost zooms from center.
+   * I have a much better understanding of what is going on with the two coordinate systems, though I'm still trying to tweak zoom. 
+   * The peculiar thing is that at the end of zoom, I calculate the new center point as a test. It is different from the previous center point, though I haven't figured out why. While messy, since we know the x and y difference between the two points, we can change our translation by half the difference. In theory, this should correct the problem and maintain the same center point (this does not work perfectly)
+
+   * Essentially, we have two coordinate systems: 
+      * the Network Coordinate System (the one with larger numbers, since its from the original GIS coordinates)
+      * the Display Coordinate System (the one that is gotten by applying the scale to the Network Coordinate System)
+   * The Display System should, in theory, correspond to pixels. However, it does not exactly do this. Technically, the display system specifies our ViewBox. After the original starting scale, the system changes as zoom increases and decreases. 
+
+
 ## Jingjing
 **ToDo**
 
