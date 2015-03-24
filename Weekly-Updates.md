@@ -16,9 +16,10 @@ Explore the following see what can be done first
 
 **Report**
 * The animation is now updating the particle number shown on map to reflect the "tot_refl_med_nomask", using arbitrary proportion for now
-* Filtered out wind data
+* Filtered out wind data, now the particles only represent the birds
+* Fixed the calculation error. 
 * Tried to draw a separate set of wind particles, not successful yet, need to think more about where to start separating the bird/wind data. Right now, I am separating them by reading and checking each row. I feel there might be something that can be done when processing the csv file at the very beginning.
-* Not sure how the dates work exactly, need to go through code more when moving on to this task.
+* Not sure how the dates work exactly, need to go through code more when moving on to this task. Before fixing this it is hard to compare with the other website pictures to see if the bird movements make sense.
 
 # March 4th to March 10rd
 ## Kim
