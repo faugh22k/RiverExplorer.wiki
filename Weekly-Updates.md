@@ -5,7 +5,9 @@
 **Report**
 ## Jingjing
 **ToDo**
+
 Explore the following see what can be done first
+
 *reflect the change in number of birds
 *show wind particles separately/as background
 *fix dates
