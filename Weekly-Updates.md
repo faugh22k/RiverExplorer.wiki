@@ -1,3 +1,16 @@
+# March 25th to March 31st
+## Kim
+**ToDo**
+* Rework zoom approach
+
+**Report**
+I got zoom to work! It works, it works, it works!!! It zooms from center! :D :D :D 
+
+## Jingjing
+**ToDo**
+
+**Report**
+
 # March 11th to March 24th (+ Spring Break)
 ## Kim
 **ToDo**
