@@ -1,3 +1,19 @@
+# April 1st to April 7th
+## Kim
+**ToDo**
+**Report** 
+ 
+## Jingjing
+**ToDo**
+*debug, and make bird density to be proportional to each radar data
+
+**Report**
+* worked on debug the bug from last week
+* found the bug: it was because the projection takes in parameters long lat instead of lat long...
+* now the map looks more interesting, but the density difference is not obvious
+* BUG: there are now more "light from the heaven", like once every few seconds, instead of just 1 at the beginning, might be some value out of bound thing
+
+
 # March 25th to March 31st
 ## Kim
 **ToDo**
@@ -9,9 +25,12 @@ I got zoom to work! It works, it works, it works!!! It zooms from center! :D :D 
 
 ## Jingjing
 **ToDo**
-
+  * Make bird count be proportional to each radar station
 **Report**
-
+  * added station object for each station to remember its own bird density and location
+  * added new method to create birds according to location
+  * changed the initialize & update to go through the list of stations each time when updating drawing
+  * BUG: structure makes sense, but somehow birds location start with (0,0), somewhere along the way they all became (NAN, NAN) thus no bird is showing.
 # March 11th to March 24th (+ Spring Break)
 ## Kim
 **ToDo**
