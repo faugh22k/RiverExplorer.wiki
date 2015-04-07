@@ -4,7 +4,7 @@
 * Tidy up code overall (before moving on to adding other features)
    * Clean up unneeded code that accumulated while fixing zoom. 
    * Update comments
-* Try to test for any bugs. 
+* Try to test for any bugs in advance of adding new features. 
 * Start looking into details for adding map overlay. 
 
 **Report** 
