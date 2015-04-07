@@ -1,7 +1,8 @@
 # April 8th to April 14th
 ## Kim
 **Todo**
-
+* Fix habitat improvement inconsistency
+* Investigate the not-really-a-tree problem, especially in light of Deerfield watershed
 **Report**
 
 ## Jingjing
