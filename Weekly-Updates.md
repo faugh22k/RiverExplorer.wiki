@@ -26,11 +26,13 @@ I got zoom to work! It works, it works, it works!!! It zooms from center! :D :D 
 ## Jingjing
 **ToDo**
   * Make bird count be proportional to each radar station
+
 **Report**
   * added station object for each station to remember its own bird density and location
   * added new method to create birds according to location
   * changed the initialize & update to go through the list of stations each time when updating drawing
   * BUG: structure makes sense, but somehow birds location start with (0,0), somewhere along the way they all became (NAN, NAN) thus no bird is showing.
+
 # March 11th to March 24th (+ Spring Break)
 ## Kim
 **ToDo**
