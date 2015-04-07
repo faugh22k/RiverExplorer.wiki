@@ -1,7 +1,19 @@
 # April 1st to April 7th
 ## Kim
 **ToDo**
+* Tidy up code overall (before moving on to adding other features)
+   * Clean up unneeded code that accumulated while fixing zoom. 
+   * Update comments
+* Try to test for any bugs. 
+* Start looking into details for adding map overlay. 
+
 **Report** 
+* Code tidied!
+* Found an inconsistency with habitat gain display. 
+   * When storing the original habitat of a subnetwork we use the accessibility that is coming into that subnetwork (we don't start with accessibility of 1). 
+   * This means that when we select the subnetwork directly and now the starting accessibility is 1, we see a habitat gain before we have changed the budget. 
+   * I'm changing the way we store the original habitat of a subnetwork to fix this inconsistency. 
+* Started looking over map overlay. 
  
 ## Jingjing
 **ToDo**
