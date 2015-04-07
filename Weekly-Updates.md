@@ -3,10 +3,19 @@
 **Todo**
 * Fix habitat improvement inconsistency
 * Investigate the not-really-a-tree problem, especially in light of Deerfield watershed
+
 **Report**
 
 ## Jingjing
 **ToDo**
+* Things to experiment with:
+   * Half life
+   * Number particles per frame
+   * Removal of particles 
+   * Have birds land
+* Light from heaven
+* Throw out things larger than certain distance
+* Possibly work with the grid interpolation if the experimentation visual results are not fruitful
 
 **Report**
 
