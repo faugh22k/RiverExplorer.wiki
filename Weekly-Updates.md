@@ -15,7 +15,7 @@
    * Have birds land
 * Light from heaven
 * Throw out things larger than certain distance
-* Possibly work with the grid interpolation if the experimentation visual results are not fruitful
+* Possibly work with the grid interpolation if there is time and the experimentation visual results are not fruitful
 
 **Report**
 
