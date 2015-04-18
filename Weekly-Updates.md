@@ -23,7 +23,7 @@
 * The original half life seems to be okay.
 * Changed the input data structure, now each station holds its own data sorted according to sunset date. and at each round of updateRadarData, one reading from each station is considered (ignored if it is wind). 
 * used when.js on loading csv file too so it doesn't block (but there is nothing to show before csv loads anyway, just in case there can be other things running during loading)
-* God is still shooting birds, I narrowed it down to the field function which is sometimes undefined in the original code.I tried to bypass the undefined function and that causes more light from heaven. Did not trace further details because I kind of like this bug... maybe I will leave it the the very end.
+* God is still shooting birds, I narrowed it down to the field function which is sometimes undefined in the original code.I tried to bypass the undefined function and that causes more light from heaven. Did not trace further details because I kind of like this bug :p maybe I will leave it as the very last task...
 * threw out things outside of certain radius, now the squares are gone.
 
 # April 1st to April 7th
