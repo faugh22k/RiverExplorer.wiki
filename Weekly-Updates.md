@@ -20,10 +20,11 @@
 **Report**
 * fixed the "bird overflow" bug: it was because the bird number at each station was not reset to 0 after each night...(i.e. land the birds after each round of readings) and without that, the previous flying birds are always in the sky and the reading from the next day gets added to the previous day too. The deletion didn't work because the total amount of birds that are supposed to be there was miscalculated.
 * now the birds are finally sane... the migration movements happen in waves, and there are finally quite moments, and they don't seem to be massive bird invasion anymore.
-* changed the input data structure, now each station holds its own data sorted according to sunset date. and at each round of updateRadarData, one reading from each station is considered (ignored if it is wind).
-* used when.js on loading csv file too so it doesn't block (but there is nothing to show before csv loaded anyway, just in case there can be other things running during loading)
-* God is still shooting birds, I think it is related to the field function which is sometimes undefined in the original code.I tried to bypass the undefined function and that causes more light from heaven.
-* threw out things outside of certain radius
+* The original half life seems to be okay.
+* Changed the input data structure, now each station holds its own data sorted according to sunset date. and at each round of updateRadarData, one reading from each station is considered (ignored if it is wind). 
+* used when.js on loading csv file too so it doesn't block (but there is nothing to show before csv loads anyway, just in case there can be other things running during loading)
+* God is still shooting birds, I narrowed it down to the field function which is sometimes undefined in the original code.I tried to bypass the undefined function and that causes more light from heaven. Did not trace further details because I kind of like this bug... maybe I will leave it the the very end.
+* threw out things outside of certain radius, now the squares are gone.
 
 # April 1st to April 7th
 ## Kim
