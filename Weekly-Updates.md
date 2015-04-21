@@ -5,6 +5,19 @@
 * Investigate the not-really-a-tree problem, especially in light of Deerfield watershed
 
 **Report**
+* I fixed the tree structure problem!
+   * Xiaojian gave us a file specifying the tree structure used by the algorithm
+   * I wrote python scripts to update our data to reflect that structure
+      * (this updates our streamscode file, which is used as input to our convertToJSON script. The ties broken version is named separately)
+   * This initially created some problems: after I (seemingly) got the scripts working, our networkExplorer showed multiple disjoint where we used to have one complete network. 
+      * (this was the state as of last week)
+      * After combing through data in the tool and in each of the data files, I discovered that the format of the tree specifying file was different than I had thought (this resulted in my scripts missing some child nodes)
+   * Our JSON data is now fixed! Our networkExplorer no longer has the problems in the Deerfield watershed. 
+      * As far as I can see, the occasional inconsistencies we were finding have all been resolved. 
+   
+The newest data file is on dropbox (BarrierAndStreamInfoOpt.json). 
+
+The habitat gain calculation inconsistency is also fixed. Now, the habitat gain is calculated purely relative to the subnetwork (as opposed to including accessibility coming in from the root, or other parent node). 
 
 ## Jingjing
 **ToDo**
@@ -19,7 +32,7 @@
 
 **Report**
 * fixed the "bird overflow" bug: it was because the bird number at each station was not reset to 0 after each night...(i.e. land the birds after each round of readings) and without that, the previous flying birds are always in the sky and the reading from the next day gets added to the previous day too. The deletion didn't work because the total amount of birds that are supposed to be there was miscalculated.
-* now the birds are finally sane... the migration movements happen in waves, and there are finally quite moments, and they don't seem to be massive bird invasion anymore.
+* now the birds are finally sane... the migration movements happen in waves, and there are finally quiet moments, and they don't seem to be massive bird invasion anymore. 
 * The original half life seems to be okay.
 * Changed the input data structure, now each station holds its own data sorted according to sunset date. and at each round of updateRadarData, one reading from each station is considered (ignored if it is wind). 
 * used when.js on loading csv file too so it doesn't block (but there is nothing to show before csv loads anyway, just in case there can be other things running during loading)
