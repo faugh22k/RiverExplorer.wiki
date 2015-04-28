@@ -4,9 +4,9 @@
 
 ## Jingjing
 
-**Todo**
+**Project Ending Point**
 
-* Fix bugs (light from heaven, radar data fetching)
+* Fix obvious bugs (light from heaven, radar data fetching)
 * Clean up code
 * Document code
 
