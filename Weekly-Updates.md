@@ -6,9 +6,9 @@
 
 **Todo**
 
-*fix bugs (light from heaven, radar data fetching)
-*clean up code
-*document code
+* Fix bugs (light from heaven, radar data fetching)
+* Clean up code
+* Document code
 
 **Report**
 * God is no longer shooting birds. I traced through the process and found the heaven light is when the y coordinates are mapped to negative numbers, might be related to the projection/field function. I decided to kill the light before it is drawn, fells like an easier fix than to trace through the projection.
