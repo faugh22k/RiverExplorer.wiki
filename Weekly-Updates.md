@@ -6,7 +6,7 @@
 
 **Project Ending Point**
 
-* Fix obvious bugs (light from heaven, radar data fetching)
+* Fix obvious bugs (light from heaven, remove mismatching dates/altitudes)
 * Clean up code
 * Document code
 
