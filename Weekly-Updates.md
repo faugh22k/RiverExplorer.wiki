@@ -12,6 +12,7 @@
 
 **Report**
 * God is no longer shooting birds. I traced through the process and found the heaven light is when the y coordinates are mapped to negative numbers, might be related to the projection/field function. I decided to kill the light before it is drawn, fells like an easier fix than to trace through the projection.
+* Cleaned up the display and centered the canvas, removed weird blank spaces etc. Made it cleaner to look at.
 
 # April 8th to April 22th
 ## Kim
