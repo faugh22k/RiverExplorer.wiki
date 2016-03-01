@@ -19,9 +19,17 @@ General
 Data
  * http://www.naturalearthdata.com/
  * http://sunlightfoundation.com/
- * http://www.data.gov/
+ * http://www.data.gov/ 
  * https://github.com/mbostock/d3/wiki/Geo-Projections
 
+***
+
+# Project Resumed!!! :D
+
+**Current Primary Goals**
+ * Map Overlay
+    * Likely bring all drawing from Raphael into our mapping/visualization library, d3
+ * Data Export
 
 ***
 
