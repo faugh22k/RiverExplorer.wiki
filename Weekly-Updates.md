@@ -6,6 +6,7 @@
    * This should involve looking at our current streamscode data to check for possible incompatibility 
 
 **Resources**
+
 Tutorials
  * Map tutorial/example: https://bost.ocks.org/mike/map/
     * Additional d3 tutorials: https://bl.ocks.org/mbostock 
