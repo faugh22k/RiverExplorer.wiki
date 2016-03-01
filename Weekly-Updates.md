@@ -1,3 +1,24 @@
+# March 1 - March 8 2016
+
+**Todo**
+* Continue getting up to speed on d3
+* Search for data to use for our map
+   * This should involve looking at our current streamscode data to check for possible incompatibility 
+
+**Resources**
+Tutorials
+ * Map tutorial/example: https://bost.ocks.org/mike/map/
+    * Additional d3 tutorials: https://bl.ocks.org/mbostock 
+ * Slideshow tutorial: http://maptimeboston.github.io/d3-maptime/#/
+General
+ * https://www.toptal.com/javascript/a-map-to-perfection-using-d3-js-to-make-beautiful-web-maps
+    * http://leafletjs.com/ (alternate to google maps, a more flexible/open raster mapping library, can be used with d3)
+Data
+ * http://www.naturalearthdata.com/
+ * http://sunlightfoundation.com/
+ * http://www.data.gov/
+ * https://github.com/mbostock/d3/wiki/Geo-Projections
+
 
 ***
 
