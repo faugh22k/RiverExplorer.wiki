@@ -1,6 +1,12 @@
+
+***
+
 # Final Week
 ## Kim
-**Todo**
+
+* Tidy
+* Expand Documentation/Readme
+* Demo Video
 
 ## Jingjing
 
