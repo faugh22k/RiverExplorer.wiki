@@ -11,9 +11,11 @@ Tutorials
  * Map tutorial/example: https://bost.ocks.org/mike/map/
     * Additional d3 tutorials: https://bl.ocks.org/mbostock 
  * Slideshow tutorial: http://maptimeboston.github.io/d3-maptime/#/
+
 General
  * https://www.toptal.com/javascript/a-map-to-perfection-using-d3-js-to-make-beautiful-web-maps
     * http://leafletjs.com/ (alternate to google maps, a more flexible/open raster mapping library, can be used with d3)
+
 Data
  * http://www.naturalearthdata.com/
  * http://sunlightfoundation.com/
